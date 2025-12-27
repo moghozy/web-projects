@@ -1,0 +1,275 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+    box-sizing: border-box;
+}
+
+.header {
+    position: relative;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.header-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: relative;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    background: transparent !important;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    padding-top: 20px;
+}
+
+.log, .menu {
+    background-color: transparent !important;
+}
+
+.log span {
+    background-color: transparent;
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.menu a {
+    background-color: transparent !important;
+    color: black;
+    margin-left: 15px;
+    text-decoration: none;
+    font-size: 18px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.project-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    position: relative;
+    margin: -100px auto 20px;
+    top: -1px;
+    width: 90%;
+    max-width: 700px;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.project-header {
+    text-align: center;
+}
+
+.project-logo {
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.project-header h1 {
+    margin: 20px;
+    font-size: 28px;
+}
+
+.project-header p {
+    margin: 20px 0;
+    color: #666;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    padding: 20px;
+    border-radius: 50%;
+    max-width: 600px;
+    margin-top: 30px;
+}
+
+.back-btn {
+    background-color: #3cb4ac;
+    color: white;
+    border: none;
+    padding: 14px 23px;
+    border-radius: 40px;
+    margin-left: 70px;
+    cursor: pointer;
+    transition: background-color 0.3;
+}
+
+.back-btn:hover {
+    background-color: #066b6a;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bookmark {
+    width: 40px;
+    height: 40px;
+}
+
+.bookmark-btn {
+    color: #3cb4ac;
+    border: none;
+    border-radius: 40px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    max-width: 600px;
+    margin-top: 40px;
+    margin-bottom: 35px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat h2 {
+    margin: 0;
+    color: black;
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.stat p {
+    margin: 5px 0 0;
+    color: #666;
+}
+
+.blue {
+    background-color: #3cb4ac;
+    width: 78%;
+    height: 10px;
+    position: absolute;
+    border-radius: 30px;
+    
+}
+
+.about {
+    margin-top: 80px;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+.rewards {
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.rewards h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    color: #333;
+}
+
+.Pledge {
+    font-size: 14px;
+    color: #0a7d7d;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.desc {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.left {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.reward {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.reward h3 .reward .Pledge {
+    display: inline-block;
+    margin: 0;
+}
+
+.reward .Pledge {
+    margin-left: auto;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.reward .btn {
+    align-self: flex-end;
+    margin-top: 10px;
+}
+
+.reward p {
+    margin: 5px o;
+}
+
+.btn{
+    background-color: #3cb4ac;
+    color: white;
+    border: none;
+    padding: 14px 23px;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3;
+}
+
+.btn:hover {
+    background-color: #066b6a;
+}
+
+.reward button:disabled {
+    align-self: flex-end;
+    background-color: #ddd;
+    font-weight: bold;
+    color: white;
+    border: none;
+    padding: 14px 23px;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 14px;
+}
